@@ -10,6 +10,7 @@
 html,
 body {
     color: white;
+    scroll-behavior: smooth;
 }
 
 .container {
@@ -62,7 +63,7 @@ nav ul li:hover {
 }
 
 .hero-section {
-    background-image: url(/images/hero_image.png);
+    background-image: url(images/hero_image.png);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -163,7 +164,7 @@ nav ul li:hover {
 
 .video-section {
     height: 100vh;
-    background-image: url(/images/video.png);
+    background-image: url(images/video.png);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
